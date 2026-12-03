@@ -100,7 +100,7 @@ jobs:
               text = fetch_url(
                   url,
                   {
-                      "User-Agent": "Turbo-Transit-Logistics-Fuel-Tracker",
+                      "User-Agent": "Turbo-Transit-Logistics-Fuel-Tracker", "Authorization": "Bearer ${{ secrets.GITHUB_TOKEN }}",
                       "Accept": "application/vnd.github+json"
                   }
               )
