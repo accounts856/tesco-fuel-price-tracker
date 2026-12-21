@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "target_postcode": "M23 9TJ",
   "station_name": "BAGULEY EXTRA - PETROL FILLING STATION",
   "fuel": "B7S",
   "fuel_description": "Standard diesel",
   "tesco_diesel_average_pence": 180.9,
-  "archive_commit": "667d21c96daeb874f61c76a29f7b7f1daef73a05",
-  "archive_timestamp": "2026-12-19T16:02:49Z"
+  "archive_commit": "c81be847f87299619f9ba02f6fdf1682538c3343",
+  "archive_timestamp": "2026-12-20T16:02:38Z"
 }
